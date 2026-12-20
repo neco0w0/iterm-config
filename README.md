@@ -1,14 +1,14 @@
 # iTerm2 Config
 
-My iTerm2 appearance: color schemes, font and a theme profile.
+iTerm2 appearance: color schemes, font and a theme profile.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `Zhuoyu-Dark.itermcolors` | Dark-mode color preset (background `#15191f`, text `#dcdcdc`) |
-| `Zhuoyu-Light.itermcolors` | Light-mode color preset (background `#fafafa`, text `#101010`) |
-| `Zhuoyu-Theme.json` | Appearance-only profile: both color sets, font, spacing, cursor, status bar |
+| `Dark.itermcolors` | Dark-mode color preset (background `#15191f`, text `#dcdcdc`) |
+| `Light.itermcolors` | Light-mode color preset (background `#fafafa`, text `#101010`) |
+| `Theme.json` | Appearance-only profile: both color sets, font, spacing, cursor, status bar |
 
 ## Requirements
 
@@ -24,7 +24,7 @@ My iTerm2 appearance: color schemes, font and a theme profile.
 **Whole theme as a profile**
 
 1. Settings → Profiles → Other Actions → **Import JSON Profiles…**
-2. Choose `Zhuoyu-Theme.json`.
+2. Choose `Theme.json`.
 3. Optional: Other Actions → **Set as Default**.
 
 Or copy the JSON to `~/Library/Application Support/iTerm2/DynamicProfiles/`;
@@ -35,9 +35,9 @@ iTerm2 loads it automatically.
 1. Settings → Profiles → Colors → turn on **Use different colors for light mode
    and dark mode**.
 2. Color Presets… → **Import…**, pick both `.itermcolors` files.
-3. Select `Zhuoyu-Dark` in the Dark tab and `Zhuoyu-Light` in the Light tab.
+3. Select `Dark` in the Dark tab and `Light` in the Light tab.
 
 ## Other appearance settings
 
-- Settings → Appearance → General → Theme: **Minimal** (to match my setup).
+- Settings → Appearance → General → Theme: **Minimal** (matches this theme).
 - Status bar: battery, CPU, memory.
